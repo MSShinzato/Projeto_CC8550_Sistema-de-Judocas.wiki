@@ -93,11 +93,25 @@ Esta pessoa não irá interagir diretamente com o sistema. É responsável por i
 | Descrição | Registra dados do aluno no sistema. |
 | Prioridade| Alta|
 | Risco|  Baixo|
-| Pré-condições      | 1. O secretário está com o sistema iniciado na tela principal. 2. A taxa de filiação já foi paga;                                                                                                                                         |
+| Pré-condições      | 1. O secretário está com o sistema iniciado na tela principal. 2. A taxa de filiação já foi paga;|
 | Pós-condição       | 1. O Sistema emitir carteira de filiado.| 
-|Trigger |O Aluno ou Professor solicita ao secretário filiação de Aluno na
-Federação;|
+|Trigger |O Aluno ou Professor solicita ao secretário filiação de Aluno na Federação;|
 |Fluxo de Eventos |1. O Aluno ou Professor solicita filiação de um aluno; 2. O Secretário seleciona a opção “Cadastrar Aluno” do sistema; 3. O Sistema exibe a tela de cadastro de alunos; 4. O Aluno ou Professor fornece os dados do aluno a ser cadastrado; 5. O Secretário insere os dados do Aluno no sistema; 6. O Secretário seleciona a opção “Confirmar Cadastro”; 7. O Sistema confirma a filiação do Aluno e fornece o número de filiado;|
 |Fluxo Alternativo| 6.a Dados inválidos foram fornecidos; 6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos; 6.a.2 Retorna para o passo 3; 6.b Dados obrigatórios não foram fornecidos; 6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; 6.b.2 Retorna para o passo 3.|
+|Requisitos nãofuncionais relacionados| E1-1. Usabilidade E1-2. Confiabilidade|
+
+
+| Caso de Usos| E2 - Buscar Aluno                                                                                                                                         |
+|--------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| Atores             | Primário: Secretário|
+| Descrição | Pesquisa por alunos cadastrados no sistema. |
+| Prioridade| Alta|
+| Risco|  Baixo|
+| Pré-condições      | 1. Já existem alunos cadastrados no sistema; 2. O secretário já sabe qual aluno vai buscar e algumas dados sobre ele; 3. O secretário está com o sistema iniciado na tela principal.|
+| Pós-condição       | N/D.| 
+|Trigger |O Secretário necessita dos dados de um aluno; Atualização de aluno;|
+|Fluxo de Eventos |1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema; 2. O Sistema exibe a tela de busca de alunos; 3. O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno; 4. O Secretário seleciona a opção “Buscar”; 5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando.|
+|Fluxo Alternativo| 4.a O Sistema não encontrou nenhum Aluno com os dados informados 4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos; 4.a.2 Retorna para o passo 2.|
+|Requisitos nãofuncionais relacionados| E1-1. Performance|
 
 
