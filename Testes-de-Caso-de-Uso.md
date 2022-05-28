@@ -43,14 +43,9 @@
 
 | ID                      | 1 | 2 | 3 | 4 |
 |-------------------------|---|---|---|---|
-| ID Filiado              |   |   |   |   |
-| Nome Filiado            |   |   |   |   |
-| Registro CBJ Filiado    |   |   |   |   |
-| Data Nascimento Filiado |   |   |   |   |
-| Data Cadastro Filiado   |   |   |   |   |
-| Telefone1 Filiado       |   |   |   |   |
-| Telefone2 Filiado       |   |   |   |   |
-| E-mail Filiado          |   |   |   |   |
+| ID Filiado              | válido | não encontrado  |   |   |
+| Nome Filiado            | válido | não encontrado  |   |   |
+| Registro CBJ Filiado    | válido | não encontrado  |   |   |
 
 # Caso de Teste E3 - Atualizar Aluno
 ## Tabela de Cenário
@@ -66,25 +61,25 @@
 
 | ID                      | 1 | 2 | 3 | 4 |
 |-------------------------|---|---|---|---|
-| ID Filiado              |   |   |   |   |
-| Nome Filiado            |   |   |   |   |
-| Registro CBJ Filiado    |   |   |   |   |
-| Data Nascimento Filiado |   |   |   |   |
+| ID Filiado              | x  | x  |   |   |
+| Nome Filiado            | x  | x  |   |   |
+| Registro CBJ Filiado    | x  | x  | x  | x  |
+| Data Nascimento Filiado | x  |   |   |   |
 | Data Cadastro Filiado   |   |   |   |   |
-| Telefone1 Filiado       |   |   |   |   |
+| Telefone1 Filiado       | x  |   | x  |   |
 | Telefone2 Filiado       |   |   |   |   |
-| E-mail Filiado          |   |   |   |   |
-| CPF Filiado             |   |   |   |   |
-| Número RG               |   |   |   |   |
-| Órgão Expedidor RG      |   |   |   |   |
-| Cor Faixa               |   |   |   |   |
-| Data de Entrega Faixa   |   |   |   |   |
-| Rua                     |   |   |   |   |
-| Número                  |   |   |   |   |
-| Bairro                  |   |   |   |   |
-| Cidade                  |   |   |   |   |
-| Estado                  |   |   |   |   |
-| CEP                     |   |   |   |   |
+| E-mail Filiado          | x  |   | x  |   |
+| CPF Filiado             | x  |   | x  |   |
+| Número RG               | x  |   | x  |   |
+| Órgão Expedidor RG      | x  |   |   |   |
+| Cor Faixa               | x  |   |   |   |
+| Data de Entrega Faixa   | x  |   |   |   |
+| Rua                     | x  |   |   |   |
+| Número                  | x  |   |   |   |
+| Bairro                  | x  |   |   |   |
+| Cidade                  | x  |   |   |   |
+| Estado                  | x  |   |   |   |
+| CEP                     | x  |   |   |   |
 
 # Caso de Teste E4 - Adicionar Professor
 ## Tabela de Cenário
