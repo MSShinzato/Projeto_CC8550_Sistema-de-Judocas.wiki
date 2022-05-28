@@ -35,17 +35,17 @@
 # Caso de Teste E2 - Buscar Aluno
 ## Tabela de Cenário
 
-| Cenário 1 | Fluxo principal |                     |                     |
-|-----------|-----------------|---------------------|---------------------|
-| Cenário 2 | Fluxo principal | Fluxo alternativo 1 |                     |
+| Cenário 1 | Fluxo principal |                     |
+|-----------|-----------------|---------------------|
+| Cenário 2 | Fluxo principal | Fluxo alternativo 1 |
 
 ## Tabela de Decisão
 
-| ID                      | 1 | 2 | 3 | 4 |
-|-------------------------|---|---|---|---|
-| ID Filiado              | válido | não encontrado  |   |   |
-| Nome Filiado            | válido | não encontrado  |   |   |
-| Registro CBJ Filiado    | válido | não encontrado  |   |   |
+| ID                      | 1 | 2 |
+|-------------------------|---|---|
+| ID Filiado              | válido | não encontrado  |
+| Nome Filiado            | válido | não encontrado  |
+| Registro CBJ Filiado    | válido | não encontrado  |
 
 # Caso de Teste E3 - Atualizar Aluno
 ## Tabela de Cenário
@@ -109,22 +109,22 @@
 # Caso de Teste E5 - Buscar Professor
 ## Tabela de Cenário
 
-| Cenário 1 | Fluxo principal |                     |                     |
-|-----------|-----------------|---------------------|---------------------|
-| Cenário 2 | Fluxo principal | Fluxo alternativo 1 |                     |
+| Cenário 1 | Fluxo principal |                     |
+|-----------|-----------------|---------------------|
+| Cenário 2 | Fluxo principal | Fluxo alternativo 1 |
 
 ## Tabela de Decisão
 
-| ID                      | 1 | 2 | 3 | 4 |
-|-------------------------|---|---|---|---|
-| ID Filiado              |   |   |   |   |
-| Nome Filiado            |   |   |   |   |
-| Registro CBJ Filiado    |   |   |   |   |
-| Data Nascimento Filiado |   |   |   |   |
-| Data Cadastro Filiado   |   |   |   |   |
-| Telefone1 Filiado       |   |   |   |   |
-| Telefone2 Filiado       |   |   |   |   |
-| E-mail Filiado          |   |   |   |   |
+| ID                      | 1 | 2 |
+|-------------------------|---|---|
+| ID Filiado              |   |   |
+| Nome Filiado            |   |   |
+| Registro CBJ Filiado    |   |   |
+| Data Nascimento Filiado |   |   |
+| Data Cadastro Filiado   |   |   |
+| Telefone1 Filiado       |   |   |
+| Telefone2 Filiado       |   |   |
+| E-mail Filiado          |   |   |
 
 # Caso de Teste E6 - Atualizar Professor
 ## Tabela de Cenário
@@ -133,8 +133,8 @@
 |-----------|-----------------|---------------------|---------------------|
 | Cenário 2 | Fluxo principal | Fluxo alternativo 1 |                     |
 | Cenário 3 | Fluxo principal | Fluxo alternativo 2 |                     |
-| Cenário 3 | Fluxo principal | Fluxo alternativo 3 |                     |
-| Cenário 4 | Fluxo principal | Fluxo alternativo 2 | Fluxo alternativo 3 |
+| Cenário 4 | Fluxo principal | Fluxo alternativo 3 |                     |
+| Cenário 5 | Fluxo principal | Fluxo alternativo 2 | Fluxo alternativo 3 |
 
 ## Tabela de Decisão
 
@@ -180,22 +180,22 @@
 # Caso de Teste E8 - Buscar Entidade
 ## Tabela de Cenário
 
-| Cenário 1 | Fluxo principal |                     |                     |
-|-----------|-----------------|---------------------|---------------------|
-| Cenário 2 | Fluxo principal | Fluxo alternativo 1 |                     |
+| Cenário 1 | Fluxo principal |                     |
+|-----------|-----------------|---------------------|
+| Cenário 2 | Fluxo principal | Fluxo alternativo 1 |
 
 ## Tabela de Decisão
 
-| ID                      | 1 | 2 | 3 | 4 |
-|-------------------------|---|---|---|---|
-| ID Filiado              |   |   |   |   |
-| Nome Filiado            |   |   |   |   |
-| Registro CBJ Filiado    |   |   |   |   |
-| Data Nascimento Filiado |   |   |   |   |
-| Data Cadastro Filiado   |   |   |   |   |
-| Telefone1 Filiado       |   |   |   |   |
-| Telefone2 Filiado       |   |   |   |   |
-| E-mail Filiado          |   |   |   |   |
+| ID                      | 1 | 2 |
+|-------------------------|---|---|
+| ID Filiado              |   |   |
+| Nome Filiado            |   |   |
+| Registro CBJ Filiado    |   |   |
+| Data Nascimento Filiado |   |   |
+| Data Cadastro Filiado   |   |   |
+| Telefone1 Filiado       |   |   |
+| Telefone2 Filiado       |   |   |
+| E-mail Filiado          |   |   |
 
 # Caso de Teste E9 - Atualizar Entidade
 ## Tabela de Cenário
@@ -204,8 +204,8 @@
 |-----------|-----------------|---------------------|---------------------|
 | Cenário 2 | Fluxo principal | Fluxo alternativo 1 |                     |
 | Cenário 3 | Fluxo principal | Fluxo alternativo 2 |                     |
-| Cenário 3 | Fluxo principal | Fluxo alternativo 3 |                     |
-| Cenário 4 | Fluxo principal | Fluxo alternativo 2 | Fluxo alternativo 3 |
+| Cenário 4 | Fluxo principal | Fluxo alternativo 3 |                     |
+| Cenário 5 | Fluxo principal | Fluxo alternativo 2 | Fluxo alternativo 3 |
 
 ## Tabela de Decisão
 
