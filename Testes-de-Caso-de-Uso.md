@@ -54,8 +54,8 @@
 |-----------|-----------------|---------------------|---------------------|
 | Cenário 2 | Fluxo principal | Fluxo alternativo 1 |                     |
 | Cenário 3 | Fluxo principal | Fluxo alternativo 2 |                     |
-| Cenário 3 | Fluxo principal | Fluxo alternativo 3 |                     |
-| Cenário 4 | Fluxo principal | Fluxo alternativo 2 | Fluxo alternativo 3 |
+| Cenário 4 | Fluxo principal | Fluxo alternativo 3 |                     |
+| Cenário 5 | Fluxo principal | Fluxo alternativo 2 | Fluxo alternativo 3 |
 
 ## Tabela de Decisão
 
@@ -88,7 +88,9 @@
 |-----------|-----------------|---------------------|---------------------|
 | Cenário 2 | Fluxo principal | Fluxo alternativo 1 |                     |
 | Cenário 3 | Fluxo principal | Fluxo alternativo 2 |                     |
-| Cenário 4 | Fluxo principal | Fluxo alternativo 1 | Fluxo alternativo 2 |
+| Cenário 4 | Fluxo principal | Fluxo alternativo 3 |                     |
+| Cenário 5 | Fluxo principal | Fluxo alternativo 2 | Fluxo alternativo 3 |
+
 
 ## Tabela de Decisão
 
