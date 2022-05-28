@@ -11,25 +11,25 @@
 
 | ID                      | 1 | 2 | 3 | 4 |
 |-------------------------|---|---|---|---|
-| ID Filiado              |   |   |   |   |
-| Nome Filiado            |   |   |   |   |
-| Registro CBJ Filiado    |   |   |   |   |
-| Data Nascimento Filiado |   |   |   |   |
-| Data Cadastro Filiado   |   |   |   |   |
-| Telefone1 Filiado       |   |   |   |   |
-| Telefone2 Filiado       |   |   |   |   |
-| E-mail Filiado          |   |   |   |   |
-| CPF Filiado             |   |   |   |   |
-| Número RG               |   |   |   |   |
-| Órgão Expedidor RG      |   |   |   |   |
-| Cor Faixa               |   |   |   |   |
-| Data de Entrega Faixa   |   |   |   |   |
-| Rua                     |   |   |   |   |
-| Número                  |   |   |   |   |
-| Bairro                  |   |   |   |   |
-| Cidade                  |   |   |   |   |
-| Estado                  |   |   |   |   |
-| CEP                     |   |   |   |   |
+| ID Filiado              | válido  |   |   |   |
+| Nome Filiado            | válido  |   | não informado  |   |
+| Registro CBJ Filiado    | válido  | inválido | não informado  | inválido/não informado |
+| Data Nascimento Filiado | válido  |   | não informado  |   |
+| Data Cadastro Filiado   | válido  |   |   |   |
+| Telefone1 Filiado       | válido  |   | não informado  |   |
+| Telefone2 Filiado       | válido  |   |   |   |
+| E-mail Filiado          | válido  | inválido | não informado  | inválido/não informado  |
+| CPF Filiado             | válido  | inválido | não informado  | inválido/não informado  |
+| Número RG               | válido  | inválido | não informado  | inválido/não informado  |
+| Órgão Expedidor RG      | válido  |   | não informado  |   |
+| Cor Faixa               | válido  |   | não informado  |   |
+| Data de Entrega Faixa   | válido  |   |   |   |
+| Rua                     | válido  |   | não informado  |   |
+| Número                  | válido  |   | não informado  |   |
+| Bairro                  | válido  |   | não informado  |   |
+| Cidade                  | válido  |   | não informado  |   |
+| Estado                  | válido  |   | não informado  |   |
+| CEP                     | válido  |   | não informado  |   |
 
 
 # Caso de Teste E2 - Buscar Aluno
