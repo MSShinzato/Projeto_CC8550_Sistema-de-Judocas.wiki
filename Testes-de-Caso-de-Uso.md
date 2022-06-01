@@ -47,6 +47,31 @@
 | Nome Filiado            | válido | não encontrado  |
 | Registro CBJ Filiado    | válido | não encontrado  |
 
+## Roteiros de teste
+### Cenário 1
+
+1. Secretário acessa a opção "Pesquisar Aluno";
+2. É exibido a tela pelo sistema;
+3. Secretário entra com as informações do Aluno;
+3.1. Secretário entra com o ID "3331L";
+3.2. Secretário entra com o nome "José Alves";
+3.3. Secretário entra com o Regitro CBJ "123456789-2";
+4. Secretário aperta o botão "Buscar";
+5.  Sistema traz as informações referentes ao Aluno;
+
+### Cenário 2
+
+1. Secretário acessa a opção "Pesquisar Aluno";
+2. É exibido a tela pelo sistema;
+3. Secretário entra com as informações do Aluno;
+3.1. Secretário entra com o ID "3332L";
+3.2. Secretário entra com o nome "José Silva";
+3.3. Secretário entra com o Regitro CBJ "123456789-1";
+4. Secretário aperta o botão "Buscar";
+5. Sistema não encontra o Aluno;
+5.1. Sistema informa que o Aluno não está cadastrado;
+5.2. Sistema retorna para a tela de pesquisa;
+
 # Caso de Teste E3 - Atualizar Aluno
 ## Tabela de Cenário
 
