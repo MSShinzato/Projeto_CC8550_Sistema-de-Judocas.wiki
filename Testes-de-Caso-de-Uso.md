@@ -144,6 +144,32 @@
 | Nome Filiado            | válido | não encontrado  |
 | Registro CBJ Filiado    | válido | não encontrado  |
 
+## Roteiros de teste
+### Cenário 1
+
+1. Secretário acessa a opção "Pesquisar Professor";
+2. É exibido a tela pelo sistema;
+3. Secretário entra com as informações do Professor;
+3.1. Secretário entra com o ID "3332L";
+3.2. Secretário entra com o nome "Augusto Flores";
+3.3. Secretário entra com o Regitro CBJ "123456789-3";
+4. Secretário aperta o botão "Buscar";
+5.  Sistema traz as informações referentes ao Professor;
+
+### Cenário 2
+
+1. Secretário acessa a opção "Pesquisar Professor";
+2. É exibido a tela pelo sistema;
+3. Secretário entra com as informações do Professor;
+3.1. Secretário entra com o ID "3333L";
+3.2. Secretário entra com o nome "Arthur Gomes";
+3.3. Secretário entra com o Regitro CBJ "123456780-1";
+4. Secretário aperta o botão "Buscar";
+5. Sistema não encontra o Professor;
+5.1. Sistema informa que o Professor não está cadastrado;
+5.2. Sistema retorna para a tela de pesquisa;
+
+
 # Caso de Teste E6 - Atualizar Professor
 ## Tabela de Cenário
 
