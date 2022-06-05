@@ -33,6 +33,31 @@
 | Entidade                     | válido  |  válido | não informado  |  válido |
 | CNPJ                     | válido  |  válido | não informado  |  válido |
 
+## Roteiro de teste
+### Cenário 1
+1.0. Aluno/Professor solicita o cadastro no sistema
+2.0. Aluno/Professor envia as informações para o Secretário
+3.0. Secretário acessa o software
+4.0. Secretário visualiza a tela principal do software
+5.0. Secretário acessa a tela de "Cadastrar Aluno"
+6.0. Secretário entra com as informações fornecidas pelo Aluno/Professor
+6.1. Secretário entra com o nome "José Silva";
+6.2. Secretário entra com a Data de Nascimento "12/07/1998";
+6.3. Secretário entra com o e-mail "jose.silva98@gmail.com";
+6.4. Secretário entra com o telefone "(DDD)912345678"
+6.5. Secretário entra com o telefone "(DDD)912345679"
+6.6. Secretário entra com o CPF "12345678901";
+6.7. Secretário entra com o RG "551234567"
+6.8. Secretário entra com o órgão "SSP"
+6.9. Secretário entra com a Cor da Faixa "Marron";
+6.10. Secretário entra com a data de Entrega da Faixa "29/11/2020;
+6.11. Secretário entra com o nome da rua "Rua São Caetano"
+6.12. Secretário entra com o nome do bairro "Centro"
+6.13. Secretário entra com o nome da cidade "Teresina"
+6.14. Secretário entra com o UF "PI"
+6.15. Secretário entra com o CEP "029540-100"
+6.16. Secretárui entra com a entidade "Academia de Judô Jitakyoei"
+6.17. Secretário entra com o CNPJ "42639601000199"
 
 # Caso de Teste E2 - Buscar Aluno
 ## Tabela de Cenário
@@ -40,32 +65,6 @@
 | Cenário 1 | Fluxo principal |                     |
 |-----------|-----------------|---------------------|
 | Cenário 2 | Fluxo principal | Fluxo alternativo 1 |
-
-## Roteiro de teste
-### Cenário 1
-1.0 Aluno/Professor solicita o cadastro no sistema
-2.0 Aluno/Professor envia as informações para o Secretário
-3.0 Secretário acessa o software
-4.0 Secretário visualiza a tela principal do software
-5.0 Secretário acessa a tela de "Cadastrar Aluno"
-6.0 Secretário entra com as informações fornecidas pelo Aluno/Professor
-6.1 Secretário entra com o nome "José Silva";
-6.2 Secretário entra com a Data de Nascimento "12/07/1998";
-6.3 Secretário entra com o e-mail "jose.silva98@gmail.com";
-6.4 Secretário entra com o telefone "(DDD)912345678"
-6.5 Secretário entra com o telefone "(DDD)912345679"
-6.6 Secretário entra com o CPF "12345678901";
-6.7 Secretário entra com o RG "551234567"
-6.8 Secretário entra com o órgão "SSP"
-6.9 Secretário entra com a Cor da Faixa "Marron";
-6.10 Secretário entra com a data de Entrega da Faixa "29/11/2020;
-6.11 Secretário entra com o nome da rua "Rua São Caetano"
-6.12 Secretário entra com o nome do bairro "Centro"
-6.13 Secretário entra com o nome da cidade "Teresina"
-6.14 Secretário entra com o UF "PI"
-6.15 Secretário entra com o CEP "029540-100"
-6.16 Secretárui entra com a entidade "Academia de Judô Jitakyoei"
-6.17 Secretário entra com o CNPJ "42639601000199"
 
 ## Tabela de Decisão
 
