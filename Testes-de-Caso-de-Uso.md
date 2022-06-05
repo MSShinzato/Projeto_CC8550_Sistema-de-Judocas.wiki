@@ -177,6 +177,8 @@
 | Cidade                  | válido  | -|válido  | não informado  |  válido |
 | Estado                  | válido  | -|válido  | não informado  |  válido |
 | CEP                     | válido  |  -|válido | não informado  |  válido |
+| Entidade                | válido  |  -|válido | não informado  |  válido |
+| CNPJ                    | válido  |  -|válido | não informado  |  válido |
 
 # Caso de Teste E4 - Adicionar Professor
 ## Tabela de Cenário
@@ -193,14 +195,28 @@
 
 | ID                      | 1 | 2 | 3 | 4 |
 |-------------------------|---|---|---|---|
-| ID Filiado              |   |   |   |   |
-| Nome Filiado            |   |   |   |   |
-| Registro CBJ Filiado    |   |   |   |   |
-| Data Nascimento Filiado |   |   |   |   |
-| Data Cadastro Filiado   |   |   |   |   |
-| Telefone1 Filiado       |   |   |   |   |
-| Telefone2 Filiado       |   |   |   |   |
-| E-mail Filiado          |   |   |   |   |
+| ID Filiado              | válido  |  válido | válido  | válido  |
+| Nome Filiado            | válido  |  válido | não informado  |  válido |
+| Registro CBJ Filiado    | válido  | inválido | não informado  | inválido |
+| Data Nascimento Filiado | válido  | válido  | não informado  |  válido |
+| Data Cadastro Filiado   | válido  |  válido | válido  | válido  |
+| Telefone1 Filiado       | válido  |  válido | não informado  |  válido |
+| Telefone2 Filiado       | válido  |  válido |  válido | válido  |
+| E-mail Filiado          | válido  | inválido | não informado  | não informado  |
+| CPF Filiado             | válido  | inválido | não informado  | não informado  |
+| Número RG               | válido  | inválido | não informado  | inválido  |
+| Órgão Expedidor RG      | válido  |  válido | não informado  |  válido |
+| Cor Faixa               | válido  |  válido | não informado  | válido  |
+| Data de Entrega Faixa   | válido  |  válido |  válido |  válido |
+| Rua                     | válido  |  válido | não informado  | válido  |
+| Número                  | válido  | válido  | não informado  |  válido |
+| Bairro                  | válido  | válido  | não informado  | válido  |
+| Cidade                  | válido  | válido  | não informado  |  válido |
+| Estado                  | válido  | válido  | não informado  |  válido |
+| CEP                     | válido  |  válido | não informado  |  válido |
+| Entidade                     | válido  |  válido | não informado  |  válido |
+| CNPJ                     | válido  |  válido | não informado  |  válido |
+
 
 
 # Caso de Teste E5 - Buscar Professor
@@ -254,16 +270,29 @@
 
 ## Tabela de Decisão
 
-| ID                      | 1 | 2 | 3 | 4 |
-|-------------------------|---|---|---|---|
-| ID Filiado              |   |   |   |   |
-| Nome Filiado            |   |   |   |   |
-| Registro CBJ Filiado    |   |   |   |   |
-| Data Nascimento Filiado |   |   |   |   |
-| Data Cadastro Filiado   |   |   |   |   |
-| Telefone1 Filiado       |   |   |   |   |
-| Telefone2 Filiado       |   |   |   |   |
-| E-mail Filiado          |   |   |   |   |
+| ID                      | 1 | 2 | 3 | 4 | 5 |
+|-------------------------|---|---|---|---|---|
+| ID Filiado              | válido  | - |válido | válido  | válido  |
+| Nome Filiado            | válido  |  válido|válido | não informado  |  válido |
+| Registro CBJ Filiado    | válido  | válido |inválido | não informado  | inválido |
+| Data Nascimento Filiado | válido  | -|válido  | não informado  |  válido |
+| Data Cadastro Filiado   | válido  | -|válido | válido  | válido  |
+| Telefone1 Filiado       | válido  | -| válido | não informado  |  válido |
+| Telefone2 Filiado       | válido  | -| válido |  válido | válido  |
+| E-mail Filiado          | válido  | -|inválido | não informado  | não informado  |
+| CPF Filiado             | válido  | -|inválido | não informado  | não informado  |
+| Número RG               | válido  | -|inválido | não informado  | inválido  |
+| Órgão Expedidor RG      | válido  |  -|válido | não informado  |  válido |
+| Cor Faixa               | válido  |  -|válido | não informado  | válido  |
+| Data de Entrega Faixa   | válido  |  -|válido |  válido |  válido |
+| Rua                     | válido  |  -|válido | não informado  | válido  |
+| Número                  | válido  | -|válido  | não informado  |  válido |
+| Bairro                  | válido  | -|válido  | não informado  | válido  |
+| Cidade                  | válido  | -|válido  | não informado  |  válido |
+| Estado                  | válido  | -|válido  | não informado  |  válido |
+| CEP                     | válido  |  -|válido | não informado  |  válido |
+| Entidade                | válido  |  -|válido | não informado  |  válido |
+| CNPJ                    | válido  |  -|válido | não informado  |  válido |
 
 # Caso de Teste E7 - Adicionar Entidade
 ## Tabela de Cenário
@@ -278,20 +307,15 @@
 
 | ID                      | 1 | 2 | 3 | 4 |
 |-------------------------|---|---|---|---|
-| ID Filiado              |   |   |   |   |
-| Nome Filiado            |   |   |   |   |
-| Registro CBJ Filiado    |   |   |   |   |
-| Data Nascimento Filiado |   |   |   |   |
-| Data Cadastro Filiado   |   |   |   |   |
-| Telefone1 Filiado       |   |   |   |   |
-| Telefone2 Filiado       |   |   |   |   |
-| E-mail Filiado          |   |   |   |   |
-| CPF Filiado             |   |   |   |   |
-| Número RG               |   |   |   |   |
-| Órgão Expedidor RG      |   |   |   |   |
-| Cor Faixa               |   |   |   |   |
-| Data de Entrega Faixa   |   |   |   |   |
-| Rua                     |   |   |   |   |
+| Rua                     | válido  |  válido | não informado  | não informado  |
+| Número                  | válido  | válido  | não informado  |  válido |
+| Bairro                  | válido  | válido  | não informado  | válido  |
+| Cidade                  | válido  | válido  | não informado  |  válido |
+| Estado                  | válido  | válido  | não informado  |  válido |
+| CEP                     | válido  |  válido | não informado  |  válido |
+| Nome Entidade           | válido  |  válido | não informado  |  válido |
+| CNPJ                    | válido  |  inválido | não informado  |  inválido |
+| Telefone                | válido  | inválido| válido | não informado  |  não informado |
 
 # Caso de Teste E8 - Buscar Entidade
 ## Tabela de Cenário
@@ -325,13 +349,14 @@
 
 ## Tabela de Decisão
 
-| ID                      | 1 | 2 | 3 | 4 |
-|-------------------------|---|---|---|---|
-| ID Filiado              |   |   |   |   |
-| Nome Filiado            |   |   |   |   |
-| Registro CBJ Filiado    |   |   |   |   |
-| Data Nascimento Filiado |   |   |   |   |
-| Data Cadastro Filiado   |   |   |   |   |
-| Telefone1 Filiado       |   |   |   |   |
-| Telefone2 Filiado       |   |   |   |   |
-| E-mail Filiado          |   |   |   |   |
+| ID                      | 1 | 2 | 3 | 4 | 5 |
+|-------------------------|---|---|---|---|---|
+| Rua                     | válido  | -|válido | não informado  | não informado  |
+| Número                  | válido  | -|válido  | não informado  |  válido |
+| Bairro                  | válido  | -|válido  | não informado  | válido  |
+| Cidade                  | válido  | -|válido  | não informado  |  válido |
+| Estado                  | válido  | -|válido  | não informado  |  válido |
+| CEP                     | válido  | -|válido | não informado  |  válido |
+| Nome Entidade           | válido  |  válido|válido | não informado  |  válido |
+| CNPJ                    | válido  |  válido|inválido | não informado  |  inválido |
+| Telefone                | válido  | -|inválido| válido | não informado  |  não informado |
