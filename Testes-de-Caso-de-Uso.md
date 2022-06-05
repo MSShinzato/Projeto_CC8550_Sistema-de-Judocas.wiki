@@ -35,29 +35,32 @@
 
 ## Roteiro de teste
 ### Cenário 1
-1.0. Aluno/Professor solicita o cadastro no sistema
-2.0. Aluno/Professor envia as informações para o Secretário
-3.0. Secretário acessa o software
-4.0. Secretário visualiza a tela principal do software
-5.0. Secretário acessa a tela de "Cadastrar Aluno"
-6.0. Secretário entra com as informações fornecidas pelo Aluno/Professor
-6.1. Secretário entra com o nome "José Silva";
-6.2. Secretário entra com a Data de Nascimento "12/07/1998";
-6.3. Secretário entra com o e-mail "jose.silva98@gmail.com";
-6.4. Secretário entra com o telefone "(DDD)912345678"
-6.5. Secretário entra com o telefone "(DDD)912345679"
-6.6. Secretário entra com o CPF "12345678901";
-6.7. Secretário entra com o RG "551234567"
-6.8. Secretário entra com o órgão "SSP"
-6.9. Secretário entra com a Cor da Faixa "Marron";
-6.10. Secretário entra com a data de Entrega da Faixa "29/11/2020;
-6.11. Secretário entra com o nome da rua "Rua São Caetano"
-6.12. Secretário entra com o nome do bairro "Centro"
-6.13. Secretário entra com o nome da cidade "Teresina"
-6.14. Secretário entra com o UF "PI"
-6.15. Secretário entra com o CEP "029540-100"
-6.16. Secretárui entra com a entidade "Academia de Judô Jitakyoei"
-6.17. Secretário entra com o CNPJ "42639601000199"
+
+1. Aluno/Professor solicita o cadastro no sistema;
+2. Aluno/Professor envia as informações para o Secretário;
+3. Secretário acessa o software;
+4. Secretário visualiza a tela principal do software;
+5. Secretário acessa a tela de "Cadastrar Aluno";
+6. Secretário entra com as informações fornecidas pelo Aluno/Professor;
+   1. Secretário entra com o nome "José Silva";
+   2. Secretário entra com a Data de Nascimento "12/07/1998";
+   3. Secretário entra com o e-mail "jose.silva98@gmail.com";
+   4. Secretário entra com o telefone "(DDD)912345678";
+   5. Secretário entra com o telefone "(DDD)912345679";
+   6. Secretário entra com o CPF "12345678901";
+   7. Secretário entra com o RG "551234567";
+   8. Secretário entra com o órgão "SSP";
+   9. Secretário entra com a Cor da Faixa "Marron";
+   10. Secretário entra com a data de Entrega da Faixa "29/11/2020;
+   11. Secretário entra com o nome da rua "Rua São Caetano";
+   12. Secretário entra com o nome do bairro "Centro";
+   13. Secretário entra com o nome da cidade "Teresina";
+   14. Secretário entra com o UF "PI";
+   15. Secretário entra com o CEP "029540-100";
+   16. Secretárui entra com a entidade "Academia de Judô Jitakyoei";
+   17. Secretário entra com o CNPJ "42639601000199";
+7. Secretário clica no botão "Cadastrar";
+8. Aparece mensagem de Aluno cadastrado com sucesso;
 
 # Caso de Teste E2 - Buscar Aluno
 ## Tabela de Cenário
@@ -80,9 +83,9 @@
 1. Secretário acessa a opção "Pesquisar Aluno";
 2. É exibido a tela pelo sistema;
 3. Secretário entra com as informações do Aluno;
-3.1. Secretário entra com o ID "3331L";
-3.2. Secretário entra com o nome "José Alves";
-3.3. Secretário entra com o Regitro CBJ "123456789-2";
+   1. Secretário entra com o ID "3331L";
+   2. Secretário entra com o nome "José Alves";
+   3. Secretário entra com o Regitro CBJ "123456789-2";
 4. Secretário aperta o botão "Buscar";
 5.  Sistema traz as informações referentes ao Aluno;
 
@@ -91,13 +94,13 @@
 1. Secretário acessa a opção "Pesquisar Aluno";
 2. É exibido a tela pelo sistema;
 3. Secretário entra com as informações do Aluno;
-3.1. Secretário entra com o ID "3332L";
-3.2. Secretário entra com o nome "José Silva";
-3.3. Secretário entra com o Regitro CBJ "123456789-1";
+   1. Secretário entra com o ID "3332L";
+   2. Secretário entra com o nome "José Silva";
+   3. Secretário entra com o Regitro CBJ "123456789-1";
 4. Secretário aperta o botão "Buscar";
 5. Sistema não encontra o Aluno;
-5.1. Sistema informa que o Aluno não está cadastrado;
-5.2. Sistema retorna para a tela de pesquisa;
+   1. Sistema informa que o Aluno não está cadastrado;
+   2. Sistema retorna para a tela de pesquisa;
 
 # Caso de Teste E3 - Atualizar Aluno
 ## Tabela de Cenário
