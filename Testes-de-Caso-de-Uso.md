@@ -204,7 +204,97 @@
 | Entidade                | válido  |  -|válido | não informado  |  válido |
 | CNPJ                    | válido  |  -|válido | não informado  |  válido |
 
+### Cenário 1
 
+1. Secretário entra na tela de "Atualizar Aluno";
+2. Sistema informa os dados que precisam ser atualizados;
+3. Secretário informa o professor quais são os dados a serem atualizados;
+4. Professor retorna com os dados;
+5. Secretário entra com as informações fornecidas:
+   1. Secretário entra com o nome da rua "Rua São Caetano";
+   2. Secretário entra com o nome do bairro "Centro";
+   3. Secretário entra com o nome da cidade "Teresina";
+   4. Secretário entra com o UF "PI";
+   5. Secretário entra com o CEP "029540-100";
+   6. Secretárui entra com a entidade "Academia de Judô Jitakyoei";
+   7. Secretário entra com o CNPJ "42639601000199";
+   3. Secretário entra com o e-mail "jose.silva98gmai.com";
+   4. Secretário entra com o telefone "(96)912345678";
+   5. Secretário entra com o telefone "(96)912345679";
+6. Sistema informa que foi atualizado com sucesso;
+7. Secretário sai da tela de atualização;
+
+### Cenário 2
+
+1. Secretário acessa a opção "Pesquisar Aluno";
+2. É exibido a tela pelo sistema;
+3. Secretário entra com as informações do Professor;
+   1. Secretário entra com o ID "3334L";
+   2. Secretário entra com o nome "José Flores";
+   3. Secretário entra com o Regitro CBJ "123456789-4";
+4. Secretário aperta o botão "Buscar";
+5. Sistema traz uma lista com os possíveis Professores;
+6. Secretário seleciona o professor;
+
+### Cenário 3
+
+1. Secretário entra na tela de "Atualizar Aluno";
+2. Sistema informa os dados que estão inválidos;
+3. Secretário informa o professor quais são os dados a serem atualizados;
+4. Professor retorna com os dados;
+5. Secretário entra com as informações fornecidas:
+   1. Secretário entra com o nome da rua "Rua São Caetano";
+   2. Secretário entra com o nome do bairro "Centro";
+   3. Secretário entra com o nome da cidade "Teresina";
+   4. Secretário entra com o UF "PI";
+   5. Secretário entra com o CEP "029540-100";
+   6. Secretárui entra com a entidade "Academia de Judô Jitakyoei";
+   7. Secretário entra com o CNPJ "42639601000199";
+   3. Secretário entra com o e-mail "jose.silva98gmai.com";
+   4. Secretário entra com o telefone "(96)912345678";
+   5. Secretário entra com o telefone "(96)912345679";
+6. Sistema informa que foi atualizado com sucesso;
+7. Secretário sai da tela de atualização;
+
+### Cenário 4
+
+1. Secretário entra na tela de "Atualizar Aluno";
+2. Sistema informa os dados não cadastrados;
+3. Secretário informa o professor quais são os dados a serem atualizados;
+4. Professor retorna com os dados;
+5. Secretário entra com as informações fornecidas:
+   1. Secretário entra com o nome da rua "Rua São Caetano";
+   2. Secretário entra com o nome do bairro "Centro";
+   3. Secretário entra com o nome da cidade "Teresina";
+   4. Secretário entra com o UF "PI";
+   5. Secretário entra com o CEP "029540-100";
+   6. Secretárui entra com a entidade "Academia de Judô Jitakyoei";
+   7. Secretário entra com o CNPJ "42639601000199";
+   3. Secretário entra com o e-mail "jose.silva98gmai.com";
+   4. Secretário entra com o telefone "(96)912345678";
+   5. Secretário entra com o telefone "(96)912345679";
+6. Sistema informa que foi atualizado com sucesso;
+7. Secretário sai da tela de atualização;
+
+### Cenário 5
+
+1. Secretário entra na tela de "Atualizar Aluno";
+2. Sistema informa os dados que são inválidos e/ou não foram cadastrados;
+3. Secretário informa o professor quais são os dados a serem atualizados;
+4. Professor retorna com os dados;
+5. Secretário entra com as informações fornecidas:
+   1. Secretário entra com o nome da rua "Rua São Caetano";
+   2. Secretário entra com o nome do bairro "Centro";
+   3. Secretário entra com o nome da cidade "Teresina";
+   4. Secretário entra com o UF "PI";
+   5. Secretário entra com o CEP "029540-100";
+   6. Secretárui entra com a entidade "Academia de Judô Jitakyoei";
+   7. Secretário entra com o CNPJ "42639601000199";
+   3. Secretário entra com o e-mail "jose.silva98gmai.com";
+   4. Secretário entra com o telefone "(96)912345678";
+   5. Secretário entra com o telefone "(96)912345679";
+6. Sistema informa que foi atualizado com sucesso;
+7. Secretário sai da tela de atualização;
 
 # Caso de Teste E4 - Adicionar Professor
 ## Tabela de Cenário
@@ -470,7 +560,7 @@
    5. Secretário entra com o CEP "029540-110";
    6. Secretárui entra com a entidade "Academia de Judô Jitakyoei";
    7. Secretário entra com o CNPJ "4263960100030";
-   8. Secretário entra com o telefone "(96)11115555"
+   8. Secretário entra com o telefone "(96)11115555";
 7. Secretário clica no botão "Cadastrar";
 8. Aparece mensagem de Entidade cadastrada com sucesso;
 
@@ -584,3 +674,87 @@
 | Nome Entidade           | válido  |  válido|válido | não informado  |  válido |
 | CNPJ                    | válido  |  válido|inválido | não informado  |  inválido |
 | Telefone                | válido  | -|inválido| válido | não informado  |  não informado |
+
+## Roteiro de teste
+### Cenário 1
+
+1. Secretário entra na tela de "Atualizar Entidade";
+2. Sistema informa os dados que precisam ser atualizados;
+3. Secretário informa o professor quais são os dados a serem atualizados;
+4. Professor retorna com os dados;
+5. Secretário entra com as informações fornecidas:
+   1. Secretário entra com o nome da rua "Rua São Caetano";
+   2. Secretário entra com o nome do bairro "Centro";
+   3. Secretário entra com o nome da cidade "Teresina";
+   4. Secretário entra com o UF "PI";
+   5. Secretário entra com o CEP "029540-110";
+   6. Secretárui entra com a entidade "Academia de Judô Jitakyoei";
+   7. Secretário entra com o CNPJ "4263960100030";
+   8. Secretário entra com o telefone "(96)11115555";
+6. Sistema informa que foi atualizado com sucesso;
+7. Secretário sai da tela de atualização;
+
+### Cenário 2
+
+1. Secretário acessa a opção "Pesquisar Entidade";
+2. É exibido a tela pelo sistema;
+3. Secretário entra com as informações do Entidade;
+   1. Secretário entra com o nome "Academia Jigoro kano";
+   2. Secretário entra com o CNPJ "42639601000105";
+4. Secretário aperta o botão "Buscar";
+5. Sistema traz uma lista com os possíveis Entidades;
+6. Secretário seleciona a Entidade;
+
+### Cenário 3
+
+1. Secretário entra na tela de "Atualizar Entidade";
+2. Sistema informa os dados que estão inválidos;
+3. Secretário informa o professor quais são os dados a serem atualizados;
+4. Professor retorna com os dados;
+5. Secretário entra com as informações fornecidas:
+   1. Secretário entra com o nome da rua "Rua São Caetano";
+   2. Secretário entra com o nome do bairro "Centro";
+   3. Secretário entra com o nome da cidade "Teresina";
+   4. Secretário entra com o UF "PI";
+   5. Secretário entra com o CEP "029540-110";
+   6. Secretárui entra com a entidade "Academia de Judô Jitakyoei";
+   7. Secretário entra com o CNPJ "4263960100030";
+   8. Secretário entra com o telefone "(96)11115555";
+6. Sistema informa que foi atualizado com sucesso;
+7. Secretário sai da tela de atualização;
+
+### Cenário 4
+
+1. Secretário entra na tela de "Atualizar Entidade";
+2. Sistema informa os dados não cadastrados;
+3. Secretário informa o professor quais são os dados a serem atualizados;
+4. Professor retorna com os dados;
+5. Secretário entra com as informações fornecidas:
+   1. Secretário entra com o nome da rua "Rua São Caetano";
+   2. Secretário entra com o nome do bairro "Centro";
+   3. Secretário entra com o nome da cidade "Teresina";
+   4. Secretário entra com o UF "PI";
+   5. Secretário entra com o CEP "029540-110";
+   6. Secretárui entra com a entidade "Academia de Judô Jitakyoei";
+   7. Secretário entra com o CNPJ "4263960100030";
+   8. Secretário entra com o telefone "(96)11115555";
+6. Sistema informa que foi atualizado com sucesso;
+7. Secretário sai da tela de atualização;
+
+### Cenário 5
+
+1. Secretário entra na tela de "Atualizar Entidade";
+2. Sistema informa os dados que são inválidos e/ou não foram cadastrados;
+3. Secretário informa o professor quais são os dados a serem atualizados;
+4. Professor retorna com os dados;
+5. Secretário entra com as informações fornecidas:
+   1. Secretário entra com o nome da rua "Rua São Caetano";
+   2. Secretário entra com o nome do bairro "Centro";
+   3. Secretário entra com o nome da cidade "Teresina";
+   4. Secretário entra com o UF "PI";
+   5. Secretário entra com o CEP "029540-110";
+   6. Secretárui entra com a entidade "Academia de Judô Jitakyoei";
+   7. Secretário entra com o CNPJ "4263960100030";
+   8. Secretário entra com o telefone "(96)11115555";
+6. Sistema informa que foi atualizado com sucesso;
+7. Secretário sai da tela de atualização;
