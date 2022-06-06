@@ -342,9 +342,9 @@
 4. Secretário visualiza a tela principal do software;
 5. Secretário acessa a tela de "Cadastrar Professor";
 6. Secretário entra com as informações fornecidas pelo Professor;
-   1. Secretário entra com o nome "José Silva";
+   1. Secretário entra com o nome "José Flores";
    2. Secretário entra com a Data de Nascimento "12/07/1998";
-   3. Secretário entra com o e-mail "jose.silva98gmai.com";
+   3. Secretário entra com o e-mail "jose.flores@gmai.com";
    4. Secretário entra com o telefone "(96)912345678";
    5. Secretário entra com o telefone "(96)912345679";
    6. Secretário entra com o CPF "12345678901";
@@ -361,6 +361,80 @@
    17. Secretário entra com o CNPJ "42639601000199";
 7. Secretário clica no botão "Cadastrar";
 8. Aparece mensagem de professor cadastrado com sucesso;
+
+### Cenário 2
+
+1. Professor solicita o cadastro no sistema;
+2. Professor envia as informações para o Secretário;
+3. Secretário acessa o software;
+4. Secretário visualiza a tela principal do software;
+5. Secretário acessa a tela de "Cadastrar Aluno";
+6. Secretário entra com as informações fornecidas pelo Professor;
+   1. Secretário entra com o nome "José Flores";
+   2. Secretário entra com a Data de Nascimento "12/07/1998";
+   3. Secretário entra com o e-mail "jose.flores98gmai.com";
+   4. Secretário entra com o telefone "(96)912345678";
+   5. Secretário entra com o telefone "(96)912345679";
+   6. Secretário entra com o CPF "12345678901";
+   7. Secretário entra com o RG "551234567";
+   8. Secretário entra com o órgão "SSP";
+   9. Secretário entra com a Cor da Faixa "Marron";
+   10. Secretário entra com a data de Entrega da Faixa "29/11/2020;
+   11. Secretário entra com o nome da rua "Rua São Caetano";
+   12. Secretário entra com o nome do bairro "Centro";
+   13. Secretário entra com o nome da cidade "Teresina";
+   14. Secretário entra com o UF "PI";
+   15. Secretário entra com o CEP "029540-110";
+   16. Secretárui entra com a entidade "Academia de Judô Jitakyoei";
+   17. Secretário entra com o CNPJ "42639601000199";
+7. Secretário clica no botão "Cadastrar";
+8. Aparece a mensagem informando que algum dado(s) informado(s) é inválido;
+9. Secretário envia um e-mail avisando que os dados não foram informados coretamente;
+10. Secretário sai da tela de cadastro;
+
+
+### Cenário 3
+
+1. Professor solicita o cadastro no sistema;
+2. Professor envia as informações para o Secretário;
+3. Secretário acessa o software;
+4. Secretário visualiza a tela principal do software;
+5. Secretário acessa a tela de "Cadastrar Professor";
+6. Secretário entra com as informações fornecidas pelo Professor;
+7. O Aluno/Professor não informa os dados para o Secretário;
+8. Aparece a mensagem informando que algum dado(s) informado(s) não foi/foram informado(s);
+9. Secretário envia um e-mail avisando que os dados não foram informados coretamente;
+10. Secretário sai da tela de cadastro;
+
+### Cenário 4
+
+1. Professor solicita o cadastro no sistema;
+2. Professor envia as informações para o Secretário;
+3. Secretário acessa o software;
+4. Secretário visualiza a tela principal do software;
+5. Secretário acessa a tela de "Cadastrar Aluno";
+6. Secretário entra com as informações fornecidas pelo Professor;
+      1. Secretário entra com o nome "José Fl0r3s";
+   2. Secretário entra com a Data de Nascimento "12/07/1998";
+   3. Secretário entra com o e-mail "";
+   4. Secretário entra com o telefone "(96)912345678";
+   5. Secretário entra com o telefone "(96)912345679";
+   6. Secretário entra com o CPF "";
+   7. Secretário entra com o RG "551234567";
+   8. Secretário entra com o órgão "SSP";
+   9. Secretário entra com a Cor da Faixa "Marron";
+   10. Secretário entra com a data de Entrega da Faixa "29/11/2020;
+   11. Secretário entra com o nome da rua "Rua São Caetano";
+   12. Secretário entra com o nome do bairro "Centro";
+   13. Secretário entra com o nome da cidade "Teresina";
+   14. Secretário entra com o UF "PI";
+   15. Secretário entra com o CEP "029540-110";
+   16. Secretárui entra com a entidade "Academia de Judô Jitakyoei";
+   17. Secretário entra com o CNPJ "42639601000199";
+7. Secretário clica no botão "Cadastrar";
+8. Aparece a mensagem informando que algum dado(s) informado(s) é/são inválido(s) e/ou não foi/foram informado(s);
+9. Secretário envia um e-mail avisando que os dados não foram informados coretamente;
+10. Secretário sai da tela de cadastro;
 
 # Caso de Teste E5 - Buscar Professor
 ## Tabela de Cenário
